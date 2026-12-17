@@ -1,0 +1,6 @@
+# Общие зависимости для lab2.py и hybrid_search.py (конфигурация E)
+# Для режима --interactive используется стандартный модуль argparse.
+numpy==2.2.6
+pandas==2.3.3
+pymorphy3==2.0.6
+scikit-learn==1.7.2
